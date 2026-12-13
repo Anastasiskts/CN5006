@@ -1,0 +1,184 @@
+/*css για υπολογιστες*/
+
+.Header_image {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    
+}
+
+.Header_image img{
+    height: 35px;
+    width: auto;
+}
+
+.library_img {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.nav_pic {
+    padding: 0% 0%;
+    
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #701616;
+    
+    
+    
+    
+}
+
+.navigation a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    
+}
+
+.drop_button {
+    font: inherit;
+    background: none;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    
+}
+
+.drop_button:focus-visible{
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+#map {
+  height: 250px;
+  width: 35%;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.d_menu {
+    position: relative;
+
+}
+
+.dropdown_menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 150px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.dropdown_menu.show {
+    display: block;
+}
+
+.dropdown_menu a{
+    display: block;
+    padding: 10px 15px;
+    color: #701616;
+    
+}
+
+.dropdown_menu a:hover {
+    background-color: #f3e6e6;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0px;
+    padding: 0px;
+   
+    
+}
+
+section, footer {
+    padding: 0px 15px;
+}
+
+.menu_links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}.phone_menu {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+/*css για κινητα*/
+@media (max-width: 600px) {
+    .navigation {
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+
+    .phone_menu{
+        display: block;
+    }
+
+    .menu_links{
+        display: none;
+        flex-direction: column; /* για να ειναι οι  κατηγοριες η μια κατω απο την άλλη*/
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+        padding: 10px 0;
+
+    }
+
+    .menu_links.open{
+        display: flex;
+
+    }
+
+    .dropdown_menu{
+        position: static;
+        box-shadow: none;
+        margin-top: 8px;
+    }
+
+   
+    .navigation a {
+        white-space: nowrap;
+    }
+
+
+    .library_img,
+    #map {
+        width: 100%;
+    }
+
+    #map {
+        height: 250px;
+    }
+    h1{
+        font-size: 1.5rem;
+    }
+    h2{
+        font-size: 1.25rem;
+    }
+
+}
