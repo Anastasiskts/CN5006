@@ -78,26 +78,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){//διαβαζουμε τα παιδι�
 
     
         
-        <nav class="navigation">
-            <a href="index.php" class="Header_image">
-            <img src="pictures/books.png" alt="Λογότυπο σελίδας" class="nav_pic">
-            <span>Βιβλιοθήκη Πειραιά</span>
-            </a>
-
-            <button class="phone_menu" id="phone_menu" aria-expanded="false" aria-controls="nav_links" aria-label="Μενού">☰</button>
-
-            <div class="menu_links" id="menu_links">
-                <a href="index.php#about">Σχετικά</a>
-                <a href="index.php#location">Βιβλία</a>
-                <div class="d_menu">
-                    <button class="drop_button" id="member_button" aria-expanded="false" aria-controls="member_menu">Είσαι μέλος; ⇩</button>
-                        <div class="dropdown_menu" id="member_menu">
-                            <a href="login.php">Σύνδεση</a>
-                            <a href="register.php">Εγγραφή</a>
-                        </div>
-                </div>
-            </div>
-        </nav>
+        <?php include("database_php/public_nav.php"); ?>
     
     <section class="form_section">
         <h1>Εγγραφή</h1>
@@ -132,7 +113,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){//διαβαζουμε τα παιδι�
 
         <label for="role_id">Ρόλος</label>
         <select id="role_id" name="role_id">
-            <option value="">Επιλέξτε ρόλο:</option>
+            <option value="">Επιλέξτε ρόλο</option>
             <option value="1" <?php if ($roleId ==1) echo'selected'; ?>>Μέλος</option>
             <option value="2" <?php if ($roleId ==2) echo'selected'; ?>>Βιβλιοθηκονόμος</option>
         </select>
@@ -143,7 +124,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){//διαβαζουμε τα παιδι�
         <small class="field_error" id="reg_code_error"></small>
 
         <button type="submit">Εγγραφή</button>
-        <p>Έχεις ηδη λογαριασμό;<a href="login.php">Σύνδεση</a></p>
+        <p>Έχεις ηδη λογαριασμό;<a href="login.php"> Σύνδεση</a></p>
 
     </form>
     </section>

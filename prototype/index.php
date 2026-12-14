@@ -11,65 +11,69 @@
 
     
         
-        <nav class="navigation">
-            <a href="index.php" class="Header_image">
-            <img src="pictures/books.png" alt="Λογότυπο σελίδας" class="nav_pic">
-            <span>Βιβλιοθήκη Πειραιά</span>
-            </a>
-
-            <button class="phone_menu" id="phone_menu" aria-expanded="false" aria-controls="nav_links" aria-label="Μενού">☰</button>
-
-            <div class="menu_links" id="menu_links">
-                <a href="#about1">Σχετικά</a>
-                <a href="#books">Βιβλία</a>
-                <div class="d_menu">
-                    <button class="drop_button" id="member_button" aria-expanded="false" aria-controls="member_menu">Είσαι μέλος; ⇩</button>
-                        <div class="dropdown_menu" id="member_menu">
-                            <a href="login.php">Σύνδεση</a>
-                            <a href="register.php">Εγγραφή</a>
-                        </div>
-                </div>
-            </div>
-        </nav>
-    </header>
+        <?php include("database_php/public_nav.php"); ?>
 
     <section class="welcome">
-        <h1> Καλώς ήρθες στη Δημοτική Βιβλιοθήκη του Πειραιά!</h1>
-        <p>Η Δημοτική Βιβλιοθήκη του Πειραιά είναι ένας χώρος που προσφέρει πρόσβαση σε βιβλία, 
-           περιοδικά και άλλες πηγές γνώσης για όλους τους πολίτες. Εδώ μπορείτε να βρείτε
+        <h1> Καλωσόρισες στη Δημοτική Βιβλιοθήκη του Πειραιά!</h1>
+        <p>Η Δημοτική Βιβλιοθήκη του Πειραιά είναι ένας χώρος που προσφέρει πρόσβαση σε πληθώρα βιβλίων, 
+           περιοδικά και πολλες άλλες πηγές γνώσης για όλους τους μικρούς και μεγάλους πολίτες. Εδώ μπορείτε να βρείτε
            πληροφορίες για τις υπηρεσίες μας, να ανακαλύψετε νέα βιβλία και να συμμετάσχετε σε
-           εκδηλώσεις και δραστηριότητες.
+           εκδηλώσεις και δραστηριότητες της βιβλιοθήκης μας.
         </p>
            
     </section>
 
-    <section id="about" class="about">
-        <h2>Σχετικά με εμάς</h2>
-        <p>Η Δημοτική Βιβλιοθήκη του Πειραιά ιδρύθηκε το 1950 και από τότε έχει εξελιχθεί σε έναν
-           σημαντικό πολιτιστικό και εκπαιδευτικό πόλο για την πόλη. Η βιβλιοθήκη διαθέτει μια
-           ευρεία συλλογή βιβλίων, περιοδικών και ψηφιακών πηγών, καθώς και χώρους για μελέτη και
-           έρευνα.</p><br>
-            <ul>
-            <li>Δευτέρα, Τρίτη, Τετάρτη & Παρασκευή: 08:30 – 14:30</li>
-            <li>Πέμπτη: 11:00 – 19:00</li>
-            <li>Σάββατο & Κυριακή: Κλειστά</li>
-            </ul><br><br>
-            <img src="pictures/library.png" alt="βιβλιοθηκη" class="library_img">
-        
-    </section>
-<br>
-    <section id="location" class="location">
-        <h2>Θα μας βρείτε</h2>
-        <p>Κολοκοτρώνη 110, Πλατεία Τερψιθέας, Πειραιάς</p>
-        <div id="map"></div>
+   
+
+
+    <section class="services">
+        <h2>Οι υπηρεσίες μας</h2>
+
+        <div class="services_layout">
+        <div class="service_cards">
+            <div class="service_card">
+                <h3>Αναγνωστήριο</h3>
+                <p>Στον 3ο όροφο, με περίπου 35 θέσεις. Εδώ μελετάτε υλικό που δεν δανείζεται: λεξικά,
+                   εγκυκλοπαίδειες, περιοδικά από τον 19ο αιώνα, χειρόγραφα, ΦΕΚ και παλιές εφημερίδες.
+                   Για την είσοδο χρειάζεται ταυτότητα.</p>
+            </div>
+            <div class="service_card">
+                <h3>Δανειστικό τμήμα</h3>
+                <p>Στον 2ο όροφο, με περίπου 18.000 τίτλους. Με την εγγραφή σας ως μέλος μπορείτε να
+                   δανειστείτε έως 3 βιβλία για 14 ημέρες, με δυνατότητα ανανέωσης.</p>
+            </div>
+            <div class="service_card">
+                <h3>Παιδική συλλογή</h3>
+                <p>Παραμύθια, λογοτεχνία για παιδιά και εφήβους και βιβλία γνώσεων, για μελέτη στον χώρο
+                   ή για δανεισμό.</p>
+            </div>
+            <div class="service_card">
+                <h3>Βιβλιοστάσιο</h3>
+                <p>Εκεί φυλάσσεται η συλλογή. Το κοινό δεν έχει ελεύθερη πρόσβαση· το υλικό το φέρνει ο
+                   υπεύθυνος της αίθουσας.</p>
+            </div>
+            <div class="service_card">
+                <h3>Φωτοαντίγραφα</h3>
+                <p>Μπορείτε να φωτοτυπήσετε έντυπο υλικό, εκτός από σπάνιες εκδόσεις, χάρτες,
+                   ολόκληρα βιβλία και φθαρμένα αντίτυπα.</p>
+            </div>
+            <div class="service_card">
+                <h3>Ξεναγήσεις</h3>
+                <p>Σχολεία και ομάδες μπορούν να επισκεφθούν τη βιβλιοθήκη με ξενάγηση από το προσωπικό.</p>
+            </div>
+        </div>
+            <img src="pictures/library_of_Piraeus.jpg" alt="Η είσοδος της Δημοτικής Βιβλιοθήκης Πειραιά" class="services_img">
+        </div>
+
+        <p class="credits">Φωτογραφία: <a href="https://commons.wikimedia.org/wiki/File:Municipal_library_of_Piraeus.jpg" target="_blank" rel="noopener">Magnus Manske</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>, μέσω Wikimedia Commons.
+           Πηγή πληροφοριών: <a href="https://el.wikipedia.org/wiki/Δημοτική_Βιβλιοθήκη_Πειραιά" target="_blank" rel="noopener">Βικιπαίδεια – Δημοτική Βιβλιοθήκη Πειραιά</a></p>
     </section>
 
     <footer class="library_footer">
         <p>© 2026 Δημοτική Βιβλιοθήκη Πειραιά. Όλα τα δικαιώματα διατηρούνται.</p>
     </footer>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="js/map.js"></script>
+    
     <script src="js/main.js"></script>
 
 </body>

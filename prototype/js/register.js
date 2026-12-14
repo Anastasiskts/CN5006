@@ -26,7 +26,7 @@ form.addEventListener("submit", function (event) {
     showError("reg_code_error", code == "" ? "Συμπληρώστε τον κωδικό εγγραφής" : "");
 
     if (!valid) {
-        event.preventDefault();   //αν υπάρχιυν λάθη η φόρμα δεν στέλνετε
+        event.preventDefault();   //αν υπάρχιυν λάθη η φόρμα δεν στέλνεται
     }
 
 });

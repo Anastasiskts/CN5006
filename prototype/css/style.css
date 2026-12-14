@@ -1,5 +1,5 @@
-/*css για υπολογιστες*/
-
+/*css για υπολογιστη*/
+/* header & img css*/
 .Header_image {
     display: flex;
     align-items: center;
@@ -23,6 +23,38 @@
     border-radius: 8px;
 }
 
+/*Core css */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0px;
+    padding: 0px;
+   
+    
+}
+
+.source{
+    text-decoration: none;
+    font-weight: bold;
+    color: #da7676;
+}
+
+.source :hover{
+    cursor: pointer;
+}
+section, footer {
+    padding: 0px 15px;
+}
+
+/*map css*/
+#map { 
+  height: 250px;
+  width: 35%;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/*navigation css*/
 .nav_pic {
     padding: 0% 0%;
     
@@ -46,7 +78,7 @@
     font-weight: bold;
     
 }
-
+/*dropdown menu for login-register*/
 .drop_button {
     font: inherit;
     background: none;
@@ -63,12 +95,7 @@
     outline-offset: 4px;
 }
 
-#map {
-  height: 250px;
-  width: 35%;
-  border-radius: 8px;
-  margin-top: 15px;
-}
+
 
 .d_menu {
     position: relative;
@@ -82,7 +109,7 @@
     right: 0;
     min-width: 150px;
     background-color: #fff;
-    border-radius: 6px;
+    border-radius: 12px;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
     z-index: 1000;
 }
@@ -100,26 +127,17 @@
 
 .dropdown_menu a:hover {
     background-color: #f3e6e6;
+    border-radius: 12px;
 }
 
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    margin: 0px;
-    padding: 0px;
-   
-    
-}
 
-section, footer {
-    padding: 0px 15px;
-}
 
 .menu_links {
     display: flex;
     gap: 30px;
     align-items: center;
 
+/*css for phone menu */
 }.phone_menu {
     display: none;
     font-size: 1.5rem;
@@ -128,7 +146,123 @@ section, footer {
     color: white;
     cursor: pointer;
 }
-/*css για κινητα*/
+
+
+/*form css*/
+.form_section{
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow:0 4px 12px rgba(0, 0, 0, 0.12);
+    
+}
+
+.form_section h1 {
+    text-align: center;
+    color: #701616;
+    margin-top: 0;
+}
+
+.form_section label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.form_section input,
+.form_section select {
+    width: 100%;
+    padding: 0 10px;
+    font: inherit;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-sizing: border-box;
+    appearance: none; /*"βγαζει" το στυλ του chrome*/
+    height: 44px;
+}
+
+/* Μόνο το dropdown του ρόλου: βελάκι δεξιά (εικόνα SVG ως φόντο) */
+.form_section select {
+    padding-right: 40px;              /* χώρος για το βελάκι */
+    background-color: #fff;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23701616' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+
+.form_section input:focus,
+.form_section select:focus {
+    outline: none;
+    border-color: #701616;
+    box-shadow: 0 0 0 3px rgba(112, 22, 22, 0.15);
+}
+
+.form_section button[type="submit"]{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    font: inherit;
+    font-weight: bold;
+    color: white;
+    background-color: #701616;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.form_section button[type="submit"]:hover {
+    background-color: #5a1111;
+}
+
+.form_section p {
+    text-align: center;
+}
+
+.form_section p a {
+    color: #701616;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Μηνύματα λάθους κάτω από τα πεδία */
+.field_error {
+    display: block;
+    color: #c0392b;
+    font-size: 0.85rem;
+    min-height: 1em;
+}
+
+
+.error_box {
+    background-color: #fdecea;
+    color: #a12622;
+    border: 1px solid #f5c2c0;
+    border-radius: 12px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}
+
+.error_box ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+
+.success_box {
+    background-color: #e8f5e9;
+    color: #1e6b2a;
+    border: 1px solid #b9dfbf;
+    border-radius: 12px;
+    padding: 10px 15px;
+}
+
+/* τελος form css*/
+
+/*css για κινητο*/
 @media (max-width: 600px) {
     .navigation {
         flex-wrap: wrap;
@@ -165,6 +299,11 @@ section, footer {
         white-space: nowrap;
     }
 
+    .form_section {
+    margin: 15px;
+    padding: 18px;
+    box-shadow: none;
+    }
 
     .library_img,
     #map {
@@ -181,4 +320,64 @@ section, footer {
         font-size: 1.25rem;
     }
 
+
+}
+/*cards css */
+.service_cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 800px;            /* για να μπούνε οι καρτέλες η μια κάτω απο την άλλη στην έκδοση για pc*/
+    margin: 20px 0;
+}
+
+.service_card {
+    background-color: #fff;
+    border-left: 4px solid #701616;
+    border-radius: 0;
+    padding: 12px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.service_card h3 {
+    margin: 0 0 6px 0;
+    color: #701616;
+}
+
+.service_card p {
+    margin: 0;
+}
+
+.credits {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+
+/* για κινητό να ειναι κάρτες και από κάτω η εικόνα και για pc να είναι οι κάρτες αριστερά και η η εικόνα δεξιά */
+.services_layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.services_img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (min-width: 900px) {
+    .services_layout {
+        flex-direction: row;          /* δίπλα δίπλα */
+        align-items: flex-start;      /* η εικόνα ξεκινά από πάνω, δεν τεντώνεται */
+    }
+    .services_layout .service_cards {
+        flex: 1;                      /* οι κάρτες παίρνουν τον υπόλοιπο χώρο */
+        margin: 0;
+    }
+    .services_img {
+        width: 40%;
+        position: sticky;             /* μένει ορατή όσο κατεβαίνεις τις κάρτες */
+        top: 20px;
+    }
 }
